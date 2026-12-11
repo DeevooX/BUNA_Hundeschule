@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="40" viewBox="0 0 60 40">
+  <style>
+    .wing { transform-box: fill-box; transform-origin: bottom center; animation: flap 0.25s infinite alternate ease-in-out; }
+    @keyframes flap { from { transform: scaleY(1); } to { transform: scaleY(-0.6); } }
+  </style>
+  <path d="M60 22 L48 18 L48 28 Z" fill="#222"/>
+  <ellipse cx="32" cy="24" rx="18" ry="9" fill="#2b2b3a"/>
+  <path class="wing" d="M22 20 L36 2 L42 20 Z" fill="#3d3d52"/>
+  <circle cx="14" cy="20" r="8" fill="#2b2b3a"/>
+  <path d="M7 19 L0 22 L7 24 Z" fill="#f0a020"/>
+  <circle cx="12" cy="18" r="2.2" fill="#ff3b3b"/>
+</svg>

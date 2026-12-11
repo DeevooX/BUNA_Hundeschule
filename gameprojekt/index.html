@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Bello rennt!</title>
+        <link rel="icon" href="data:," />
+        <link rel="stylesheet" href="index.css" />
+    </head>
+    <body>
+        <main class="box">
+            <h1>🐕 Bello rennt!</h1>
+
+            <section>
+                <h2>Ziel des Spiels</h2>
+                <p>
+                    Hund Bello rennt durch den Park. Springe über Kisten, weiche den Krähen aus oder triff sie mit einem
+                    Knochen und sammle Leckerli. Du hast <strong>3 Leben</strong>. Überlebe so lange wie möglich und hol
+                    dir den Highscore!
+                </p>
+            </section>
+
+            <section>
+                <h2>Steuerung</h2>
+                <table>
+                    <tr>
+                        <td><kbd>Enter</kbd></td>
+                        <td>Spiel starten</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>←</kbd> <kbd>→</kbd></td>
+                        <td>nach links / rechts laufen</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>Leertaste</kbd> oder <kbd>↑</kbd></td>
+                        <td>springen</td>
+                    </tr>
+                    <tr>
+                        <td><kbd>X</kbd></td>
+                        <td>Knochen werfen</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section>
+                <h2>Punkte</h2>
+                <ul>
+                    <li>+1 Punkt pro Sekunde überlebt</li>
+                    <li>+10 Punkte pro Leckerli ⭐</li>
+                    <li>+25 Punkte pro getroffener Krähe</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>🏆 Highscores</h2>
+                <ol id="highscoreList"></ol>
+            </section>
+
+            <a class="button" href="game/game.html">Spiel starten</a>
+        </main>
+
+        <script src="highscore.js"></script>
+        <script>
+            showHighscoreList(document.querySelector("#highscoreList"));
+        </script>
+    </body>
+</html>

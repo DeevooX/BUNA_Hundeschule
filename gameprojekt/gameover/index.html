@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="de">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Game Over – Bello rennt!</title>
+        <link rel="icon" href="data:," />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <main class="box">
+            <h1>Game Over!</h1>
+            <p class="score">Dein Score: <strong id="finalScore">0</strong></p>
+
+            <form id="highscoreForm">
+                <label for="playerName">Dein Name:</label>
+                <input id="playerName" type="text" maxlength="15" placeholder="Name" required />
+                <button type="submit">Speichern</button>
+            </form>
+            <p id="savedMessage" class="hidden">✅ Gespeichert!</p>
+
+            <h2>🏆 Highscores</h2>
+            <ol id="highscoreList"></ol>
+
+            <div class="links">
+                <a class="button" href="../game/game.html">Nochmals spielen</a>
+                <a class="button secondary" href="../index.html">Zum Startbildschirm</a>
+            </div>
+        </main>
+
+        <script src="../highscore.js"></script>
+        <script src="gameover.js"></script>
+    </body>
+</html>
