@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6ec6ff"/>
+      <stop offset="1" stop-color="#d8f1ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="500" fill="url(#sky)"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="150" cy="90" rx="60" ry="22"/><ellipse cx="190" cy="78" rx="40" ry="22"/>
+    <ellipse cx="560" cy="60" rx="70" ry="20"/><ellipse cx="610" cy="50" rx="40" ry="20"/>
+    <ellipse cx="840" cy="120" rx="55" ry="18"/>
+  </g>
+  <path d="M0 400 Q 125 300 250 380 T 500 370 T 750 360 T 1000 400 V 460 H 0 Z" fill="#8bc98b"/>
+  <path d="M0 430 Q 160 370 330 420 T 660 410 T 1000 430 V 460 H 0 Z" fill="#6fb36f"/>
+  <g fill="#3d7a3d">
+    <rect x="90" y="370" width="10" height="60"/><circle cx="95" cy="360" r="28"/>
+    <rect x="690" y="365" width="10" height="65"/><circle cx="695" cy="352" r="32"/>
+  </g>
+  <rect y="460" width="1000" height="40" fill="#5a9e3a"/>
+  <rect y="460" width="1000" height="6" fill="#7cc24f"/>
+  <g fill="#4a8530">
+    <rect x="40" y="475" width="30" height="4"/><rect x="230" y="482" width="40" height="4"/>
+    <rect x="470" y="474" width="25" height="4"/><rect x="640" y="485" width="35" height="4"/>
+    <rect x="880" y="477" width="30" height="4"/>
+  </g>
+</svg>

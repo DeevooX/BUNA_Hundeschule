@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+
+#wrapper {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: cadetblue;
+}
+
+#hud {
+    width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+#lives img {
+    width: 28px;
+    margin-left: 4px;
+}
+
+#playground {
+    width: 1000px;
+    height: 500px;
+    overflow: hidden;
+    border-radius: 5px;
+    box-shadow: 10px 10px 10px 10px #1212121a;
+    background-image: url(../assets/images/background.svg);
+    background-size: 1000px 500px;
+    background-repeat: repeat-x;
+}
+
+#player {
+    width: 80px;
+    height: 60px;
+    z-index: 10;
+}
+
+.obstacle {
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    z-index: 5;
+}
+
+.crow {
+    width: 60px;
+    height: 40px;
+    position: absolute;
+    z-index: 20;
+}
+
+.treat {
+    width: 36px;
+    height: 36px;
+    position: absolute;
+    z-index: 15;
+}
+
+.bone {
+    width: 34px;
+    height: 14px;
+    position: absolute;
+    z-index: 25;
+}
+
+#message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    padding: 10px 20px 20px;
+    border-radius: 10px;
+    background-color: #000000b3;
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    z-index: 100;
+}
+
+.hidden {
+    display: none;
+}
